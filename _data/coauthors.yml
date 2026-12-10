@@ -1,0 +1,6 @@
+# Links for co-author names on the publications page (optional).
+# Example:
+# "kastenmuller":
+#   - firstname: ["G.", "Gabi"]
+#     url: https://www.helmholtz-munich.de/
+{}

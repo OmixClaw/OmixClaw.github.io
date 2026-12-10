@@ -1,0 +1,128 @@
+cv:
+  name: Shahzad Ahmad
+  label: Genetic Epidemiologist
+  email: shahzad.gcu@hotmail.com
+  location: Doha, Qatar
+  image: ""
+  summary: Genetic epidemiologist working on multi-omics, the exposome and precision medicine in brain and metabolic ageing. More than 10 years of research experience, more than 50 publications, over 11,700 citations and an h-index of 28.
+
+  social_networks:
+    - network: LinkedIn
+      username: drshahzad
+    - network: ORCID
+      username: 0000-0002-8658-3790
+    - network: Google Scholar
+      username: btSe5aEAAAAJ
+
+  sections:
+    Experience:
+      - company: Sidra Medicine, Department of Genetics
+        position: Staff Scientist
+        location: Doha, Qatar
+        start_date: 2024-06
+        end_date: present
+        highlights:
+          - Lead a project integrating proteomics and metabolomics with whole-genome sequencing to improve diagnosis in genome-negative rare-disease families.
+          - Machine-learning prediction of obese versus non-obese asthma in the Qatari population from genome, methylation and metabolomics data.
+
+      - company: Oxford-GSK Institute of Molecular and Computational Medicine, University of Oxford
+        position: Senior Human Geneticist
+        location: Oxford, United Kingdom
+        start_date: 2022-12
+        end_date: 2024-05
+        highlights:
+          - Multi-omics integration in UK Biobank, AMP-AD, ADNI and OPDC to prioritise drug targets and biomarkers of drug response and disease progression.
+          - Pathway-based polygenic scores in Parkinson's disease for patient stratification and selection for iPSC lines.
+          - Supervised computational biologists building genomics and multi-omics pipelines on the Terra cloud platform.
+
+      - company: Erasmus MC, Rotterdam & Leiden Academic Centre for Drug Research
+        position: Joint Postdoctoral Researcher
+        location: The Netherlands
+        start_date: 2020-04
+        end_date: 2022-11
+        highlights:
+          - Led the GWAS meta-analysis of blood neurofilament light in 14 CHARGE cohorts (Communications Biology 2024).
+          - Genes, microbiome and exposome as drivers of the blood metabolome and brain health (Nature Aging 2026).
+          - Supervised two PhD projects and co-supervised a third.
+
+      - company: Leiden Academic Centre for Drug Research, Leiden University
+        position: Postdoctoral Researcher
+        location: Leiden, The Netherlands
+        start_date: 2019-09
+        end_date: 2020-04
+        highlights:
+          - Led an IMI-ADAPTED project on oxidative-stress metabolites in Alzheimer's disease.
+
+      - company: Erasmus MC, Rotterdam
+        position: PhD Researcher in Genetic Epidemiology
+        location: Rotterdam, The Netherlands
+        start_date: 2014-09
+        end_date: 2019-08
+        highlights:
+          - Multi-omics epidemiology of Alzheimer's disease in the Rotterdam Study and international consortia.
+
+      - company: German Cancer Research Center (DKFZ)
+        position: Research Assistant in Bioinformatics
+        location: Heidelberg, Germany
+        start_date: 2013-09
+        end_date: 2014-07
+
+    Education:
+      - institution: Erasmus Medical Center
+        location: Rotterdam, The Netherlands
+        area: Genetic Epidemiology
+        studyType: PhD
+        start_date: 2014
+        end_date: 2019
+        highlights:
+          - "Thesis: A Multi-Omics Epidemiologic Study of Alzheimer's disease. Supervisor: Prof. Cornelia van Duijn."
+
+      - institution: Netherlands Institute for Health Sciences (NIHES), Erasmus University
+        location: Rotterdam, The Netherlands
+        area: Genetic Epidemiology
+        studyType: MSc
+        start_date: 2014
+        end_date: 2017
+
+      - institution: Bonn-Aachen International Center for Information Technology, University of Bonn
+        location: Bonn, Germany
+        area: Life Science Informatics
+        studyType: MSc
+        start_date: 2011
+        end_date: 2014
+
+      - institution: Government College University
+        location: Lahore, Pakistan
+        area: Microbiology
+        studyType: BSc (Hons)
+        start_date: 2005
+        end_date: 2009
+
+    Awards:
+      - title: AAIC Travel Fellowship
+        date: 2018
+        awarder: Alzheimer's Association
+        summary: For an oral presentation at the Alzheimer's Association International Conference, Chicago.
+
+      - title: Travel grants (four times)
+        date: 2019
+        awarder: Alzheimer Nederland
+
+      - title: Foreign scholarship for MSc studies
+        date: 2011
+        awarder: Punjab Educational Endowment Fund
+
+    Skills:
+      - name: Statistical genetics
+        icon: fa-solid fa-dna
+        keywords: "GWAS, meta-analysis, rare variants, fine-mapping, colocalization, polygenic risk scores, Mendelian randomization"
+      - name: Omics and epidemiology
+        icon: fa-solid fa-flask
+        keywords: "Metabolomics, proteomics, gut microbiome, cohort studies, survival analysis, causal inference"
+      - name: Computing
+        icon: fa-solid fa-laptop-code
+        keywords: "R, Python, machine learning, Linux and Bash, Terra cloud platform, Git"
+
+    Languages:
+      - name: English
+        summary: "Fluent"

@@ -1,0 +1,8 @@
+github_users:
+  - OmixClaw
+
+repo_description_lines_max: 2
+
+github_repos:
+  - OmixClaw/gwas-functional-report
+  - OmixClaw/gwas-simulation

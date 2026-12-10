@@ -1,0 +1,10 @@
+# Journal badge colours on the publications page (optional).
+"Nat Aging":
+  url: https://www.nature.com/nataging/
+  color: "#1f3864"
+"Nat Med":
+  url: https://www.nature.com/nm/
+  color: "#1f3864"
+"Nat Genet":
+  url: https://www.nature.com/ng/
+  color: "#1f3864"
